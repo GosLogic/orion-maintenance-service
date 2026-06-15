@@ -1,0 +1,17 @@
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\application\exception\ConflictException.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\application\exception\ResourceNotFoundException.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\application\MaintenanceRequestApplicationService.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\domain\model\MaintenanceRequest.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\domain\model\RequestStatus.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\domain\model\Severity.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\domain\repository\MaintenanceRequestRepository.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\infrastructure\config\DataSeeder.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\infrastructure\config\OpenApiConfig.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\infrastructure\config\WebConfig.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\infrastructure\messaging\DomainEventPublisher.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\infrastructure\messaging\LoggingDomainEventPublisher.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\OrionMaintenanceServiceApplication.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\presentation\dto\CreateMaintenanceRequest.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\presentation\dto\MaintenanceRequestResponse.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\presentation\GlobalExceptionHandler.java
+D:\UPChexk\2026-I\Fundamentos_Arquitectura_Software\TF\orion-maintenance-service\src\main\java\com\goslogic\orion\maintenance\presentation\rest\MaintenanceRequestController.java
