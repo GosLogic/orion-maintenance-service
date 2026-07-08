@@ -24,6 +24,10 @@ import static org.mockito.Mockito.*;
 
 @ExtendWith(MockitoExtension.class)
 @MockitoSettings(strictness = Strictness.LENIENT)
+/**
+ * Estas pruebas unitarias garantizan la Idempotencia en la sincronizacion movil
+ * y la correcta gestion del ciclo de vida del vehiculo en la capa de aplicacion.
+ */
 class MaintenanceRequestApplicationServiceTest {
 
     @Mock MaintenanceRequestRepository requestRepository;
